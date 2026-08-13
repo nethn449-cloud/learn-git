@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Studio Ghibli Movies Checklist</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:navy;
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
+    h1{
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 5px;
+    }
+    h2{
+      text-align: center;
+      letter-spacing: 8px;
+      color:black;
+      margin-bottom: 40px;
+    }
+    .op{
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .movie{
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 15px;
+      background: pink;
+      padding: 10px;
+      border-radius: 12px;
+    }
+
+    .movie img{
+      width: 120px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .movie input{
+      width: 20px;
+      height: 20px;
+    }
+
+    .movie p{
+      margin: 0;
+      font-size: 18px;
+    }
+
+    @media(max-width:768px){
+      .container{
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Studio Ghibli Movies</h1>
+  <h2>CHECKLIST</h2>
+
+  <div class="op">
+
+    <div>
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/f4/8e/52/f48e520c1877982a1993a5e5824bc53a.gif">
+        <p>Suzume in 2022</p>
+      </div>
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/5b/81/85/5b8185b0907bb5c814944587cf6cdc84.gif">
+        <p>from me to you</p>
+      </div>
+
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/74/98/f3/7498f31161e23b6da8bad12d064c7bb0.gif">
+        <p>a silent voice manga(2013-2014)</p>
+      </div>
+
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/bc/1b/b3/bc1bb3bd89f46c7226304c1253b5d287.gif">
+        <p>Princess Mononoke (1997)</p>
+      </div>
+
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/b7/bf/d2/b7bfd2b98a8f69177299415612adb936.gif">
+        <p>Spirited Away (2001)</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/fd/fb/47/fdfb47001b06e13f1451093631dcae2c.gif">
+        <p>Howl's Moving Castle (2004)</p>
+      </div>
+
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/42/03/56/420356b845a88627f767c78ee9285965.gif">
+        <p>Ponyo (2008)</p>
+      </div>
+
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/b0/62/75/b06275d4617c79e337cf2243c863eef1.gif">
+        <p>The Wind Rises (2013)</p>
+      </div>
+
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/59/0e/26/590e26fc96fbbcaa30438cf5822ed65b.gif">
+        <p>Kiki's (1989)</p>
+      </div>
+      <div class="movie">
+        <input type="checkbox">
+        <img src="https://i.pinimg.com/originals/cc/3e/cd/cc3ecd7bf1f1cb3b9f08614671a3f384.gif">
+        <p>arrietty(2010)</p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

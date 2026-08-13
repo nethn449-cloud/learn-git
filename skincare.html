@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chame Minimalist Landing Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --pink: #f1c5c2;
+            --dark-pink: #d99692;
+            --cream: #fbf6f0;
+            --dark: #2b2b2b;
+            --gray: #7a7a7a;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--cream);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        .header {
+            background: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+        }
+
+        .logo {
+            font-family:'Times New Roman', Times, serif;
+            font-size: 50px;
+            font-weight: bold;
+        }
+        .nav {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-size: 0.9rem;
+        }
+
+        .nav a.active {
+            color: var(--dark-pink);
+            font-weight: 500;
+        }
+        .hero-banner img {
+            width: 100%;
+            height: auto;
+            max-height: 450px;
+            object-fit: cover;
+            display: block;
+        }
+        .hero-cta {
+            text-align: center;
+            padding: 60px 20px;
+            background: #fffdfb;
+        }
+
+        .hero-cta h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 15px;
+            font-weight: 400;
+        }
+
+        .hero-cta h1 span {
+            color: var(--dark-pink);
+            font-style: italic;
+        }
+
+        .hero-cta p {
+            color: gray;
+            max-width: 600px;
+            margin: 0 auto 20px;
+            font-size: 0.95rem;
+        }
+
+        .price {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .price span {
+            color: gray;
+            text-decoration: line-through;
+            font-size: 1.2rem;
+            margin-left: 10px;
+        }
+
+        .btn-round {
+            background: pink;
+            color: var(--dark);
+            border: none;
+            padding: 12px 40px;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            letter-spacing: 1px;
+            transition: background 0.3s;
+        }
+
+        .btn-round:hover {
+            background:var(--dark-pink);
+        }
+        .promo-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .promo-card {
+            background: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            width: 280px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-align: left;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.01);
+        }
+
+        .promo-card h3 {
+            font-size: 0.75rem;
+            color: var(--dark-pink);
+            letter-spacing: 1px;
+        }
+
+        .promo-card p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            margin: 2px 0;
+            color: var(--dark);
+        }
+
+        .circle {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+        }
+
+        .c-berry { background:rgb(87, 147, 231); }
+        .c-dark { background: rgb(52, 52, 240); }
+        .c-nude { background: blue; }
+        .catalog {
+            padding: 60px 5%;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background: var(--white);
+            padding: 25px 20px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.01);
+        }
+
+        .product-card img {
+            max-height: 160px;
+            margin: 0 auto 15px;
+            object-fit: contain;
+        }
+
+        .product-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+
+        .product-card p {
+            font-size: 0.85rem;
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+
+        .btn-pill {
+            background: var(--pink);
+            border: none;
+            width: 100%;
+            padding: 10px 0;
+            border-radius: 4px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .btn-pill:hover {
+            background: var(--dark-pink);
+        }
+        .footer {
+            background: #f7f2eb;
+            padding: 60px 5% 30px;
+            border-top: 1px solid #ece4d9;
+        }
+
+        .footer-top {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto 40px;
+        }
+
+        .footer h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            border-top: 1px solid #e3dacb;
+            padding-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .profiles {
+            display: flex;
+            gap: 30px;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .profile img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .profile h4 { font-size: 0.85rem; }
+        .profile p { font-size: 0.75rem; color: var(--gray); }
+
+        @media (max-width: 600px) {
+            .header { flex-direction: column; gap: 10px; }
+            .nav { gap: 15px; }
+            .hero-cta h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Centella</div>
+        <ul class="nav">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#" class="active">Shop</a></li>
+            <li><a href="#">Beauty Tips</a></li>
+            <li><a href="#">Cosmetics</a></li>
+            <li><a href="#">Connect</a></li>
+        </ul>
+    </header>
+    <section class="hero-banner">
+        <img src="https://i.pinimg.com/736x/30/f1/84/30f184d6802bf35049dd9bbaaef102ed.jpg" alt="">
+    </section>
+    <section class="hero-cta">
+        <h1>Glow Like Never <span>Before!</span></h1>
+        <p>Discover modern skin care essentials engineered to nurture natural radiance and everlasting youth.</p>
+        <div class="price">$90.00 <span>$120.00</span></div>
+        <button class="btn-round">SHOP NOW</button>
+        <div class="promo-grid">
+            <div class="promo-card">
+                <div><h3>BEAUTY</h3><p>Hyalu-Cica Toner</p></div>
+                <div class="circle c-berry"></div>
+            </div>
+            <div class="promo-card">
+                <div><h3>REMEDY</h3><p>Centella Ampoule</p></div>
+                <div class="circle c-dark"></div>
+            </div>
+            <div class="promo-card">
+                <div><h3>BEAUTY</h3><p>Sleeping Pack</p></div>
+                <div class="circle c-nude"></div>
+            </div>
+        </div>
+    </section>
+    <section class="catalog">
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://i.pinimg.com/736x/a2/85/af/a285afbf0192fb041a9629bb7039d283.jpg" alt="">
+                <h3>Serum</h3>
+                <p>Displays clear serum bottles on a glass display stand, giving it a medical/clinical look that emphasizes deep hydration.s</p>
+                <button class="btn-pill">SHOP NOW</button>
+            </div>
+            <div class="product-card">
+                <img src="https://i.pinimg.com/1200x/dc/ea/18/dcea187320e4d3c144e5b0a7427a2265.jpg" alt="">
+                <h3>cleanser</h3>
+                <p>Displays a cleansing foam tube alongside soft, cloud-like white soap bubbles.</p><br>
+                <button class="btn-pill">SHOP NOW</button>
+            </div>
+            <div class="product-card">
+                <img src="https://i.pinimg.com/736x/cf/0f/39/cf0f398cf29d6fd5fb05302af0e5ca0e.jpg" alt="">
+                <h3>Clay stick</h3>
+                <p>Displays a solid stick mask product (for facial application) with its cap off, next to some crumbles of clay mask.</p>
+                <button class="btn-pill">SHOP NOW</button>
+            </div>
+            <div class="product-card">
+                <img src="https://i.pinimg.com/736x/e7/50/39/e75039480e0270e316ae956c555c4fff.jpg" alt="">
+                <h3>moisturizer</h3>
+                <p>Displays a moisturizing cream tube alongside a textured smear of gel-cream across the surface.</p><br>
+                <button class="btn-pill">SHOP NOW</button>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-top">
+            <div>
+                <h2>Testimonials</h2>
+                <p style="font-style: italic; color: var(--gray);">"The organic blends completely restored my skin moisture barriers. Premium packaging."</p>
+            </div>
+            <div>
+                <h2>First Customers</h2>
+                <p style="color: var(--gray); margin-bottom: 15px;">Join our community circle today and unlock an additional 15% discount code entry.</p>
+                <button class="btn-round">SHOP NOW</button>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div>
+                <h3 style="font-family: 'Playfair Display', serif;">SORE</h3>
+                <p style="font-size: 0.75rem; color: var(--gray);">© 2026 CHAME Corp. All Rights Reserved.</p>
+            </div>
+            <div class="profiles">
+                <div class="profile">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Sarah">
+                    <div><h4>Sarah Collins</h4><p>Strategist</p></div>
+                </div>
+                <div class="profile">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Emma">
+                    <div><h4>Emma Rose</h4><p>Expert</p></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
