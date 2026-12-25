@@ -36,6 +36,7 @@
                     <div class="org">KREK HIGH SCHOOL</div>
                     <div class="detail">High School Diploma</div>
                 </div>
+
             </section>
 
             <section class="side-section">
