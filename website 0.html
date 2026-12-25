@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chihiro Movie Page</title>
+
+  <style>
+    *{margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, 
+      sans-serif;
+    }
+    body{
+      background-image:url(https://i.pinimg.com/originals/6d/71/e2/6d71e24e6d6ef7bf33b36637c0c117c2.gif);
+      background-size: contain;
+    }
+    .container{
+      width:90%; 
+      margin:auto; 
+      padding:20px;
+    }
+    .hero{
+      display:flex; 
+      justify-content:
+      space-between; 
+      align-items:center;
+      gap:30px;
+      margin-top:30px; 
+    }
+    .hero img.main-img{
+      width:350px;
+      border-radius:20px;
+    }
+    .content{
+      flex:1; 
+    }
+    .title{ 
+      font-size:70px; 
+      font-weight:bold; 
+      margin-bottom:10px;
+      color: bisque;
+    }
+    .info{
+      margin-bottom: 15px;
+      color: bisque; 
+    }
+    .description{
+      line-height:1.7; 
+      margin-bottom:20px; 
+      max-width:600px;
+      color: bisque;
+    }
+    .genres{ 
+      display:flex; 
+      gap:15px; 
+      margin-bottom:20px;}
+    .genres span{
+      border:1px solid white;
+      padding:8px 20px;
+      border-radius:20px;
+    }
+    .gallery{
+      margin-top:40px;
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:15px;
+    }
+    .gallery img{
+      width:100%;
+      height:220px;
+      object-fit:cover; 
+      border-radius:10px;
+      transition:0.3s; 
+    }
+    .gallery img:hover{ 
+      transform:scale(1.03);
+    }
+    .footer-text{
+      text-align:center;
+      margin:40px 0;
+      font-size:20px;
+      font-weight:bold;
+    }
+    @media(max-width:900px){
+      .hero{flex-direction:column;}
+      .gallery{grid-template-columns:1fr;}
+      .title{ font-size:50px; }
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+      <div class="content">
+        <h1 class="title">Chihiro</h1>
+        <p class="info">
+          2001| movie| 2h 05m | Anime |Language:Japanese
+        </p>
+        <hr style="border:1px solid white; margin-bottom:20px;">
+        <div class="hero">
+      <img src="https://i.pinimg.com/1200x/b6/66/6c/b6666caab2eea41735d5487eae4eac77.jpg" size="500px" width="100px"
+           class="main-img"
+              alt="Ponyo Movie Poster">
+        <p class="description">
+         <h6 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;size: 100px;color: bisque;">Chihiro Ogino is the main character in the animated movie Spirited Away by Studio Ghibli. <br>She is a 10-year-old girl who accidentally enters a magical spirit world while moving to a new town with her parents.
+            At the beginning of the story, Chihiro is shy, scared, and complains a lot. But after her parents are turned into pigs by a curse, she must work at a mysterious bathhouse to survive and save them.
+            </h6>
+        </p>
+      </div>
+    </div>
+    <div class="gallery">
+            <img src="https://i.pinimg.com/originals/1d/c4/b2/1dc4b242f51f2edd40f0e539f0a449c3.gif">
+            <img src="https://i.pinimg.com/originals/58/a1/1e/58a11e0d81a2d112d36590114ce86e02.gif">
+            <img src="https://i.pinimg.com/originals/b9/c0/63/b9c06393715d34634c8fce02d32df4c3.gif">
+            <img src="https://i.pinimg.com/originals/cc/e6/21/cce621fa247b570adc998e71966335ed.gif">
+            <img src="https://i.pinimg.com/originals/89/82/59/8982596bbc97a2c4a8f0ee3184cbd524.gif">
+            <img src="https://i.pinimg.com/originals/d6/26/d3/d626d365edf001940881588d670fb549.gif">
+            <img src="https://i.pinimg.com/originals/36/3a/93/363a931b8a5a695add43590774504915.gif">
+            <img src="https://i.pinimg.com/originals/3b/62/20/3b62200fbd69a261e818080650939b73.gif">
+            <img src="https://i.pinimg.com/originals/33/48/25/3348257e530fc66b5331904d4a12d4dd.gif">
+            <img src="https://i.pinimg.com/originals/4d/4b/35/4d4b352c928f0921d8007da12b8a929e.gif">
+            <img src="https://i.pinimg.com/originals/aa/09/0c/aa090c4069662f4758a567c7e75fea4c.gif">
+            <img src="https://i.pinimg.com/originals/50/6c/8c/506c8c697f82e95568e61ff42c5b6fb4.gif">
+            
+
+    </div>
+
+    <div class="footer-text">
+      Welcome To A World Where Anything Is Possible.
+    </div>
+    <hr style="border:1px solid white; margin-bottom:40px;">
+  
+  </div>
+
+</body>
+</html>
